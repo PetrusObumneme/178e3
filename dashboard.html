@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RecoverMyMoney — Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">RecoverMyMoney</h1>
+      <div class="user-actions">
+        <span id="userGreeting">Welcome, Guest</span>
+        <button id="logoutBtn" class="btn small">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+    <section class="card">
+      <h2>Report a Taken Payment</h2>
+      <p>Fill in the details below. All fields are required.</p>
+
+      <form id="reportForm" autocomplete="off">
+        <label class="field">
+          <span>Full Name</span>
+          <input id="fullName" name="name" placeholder="John Doe" required>
+        </label>
+
+        <label class="field">
+          <span>Email</span>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </label>
+
+        <label class="field">
+          <span>Phone</span>
+          <input id="phone" name="phone" type="tel" placeholder="+234 901 234 5678" required>
+        </label>
+
+        <label class="field">
+          <span>Amount (e.g. $500 or 0.01 BTC)</span>
+          <input id="amount" name="amount" placeholder="$500 or 0.01 BTC" required>
+        </label>
+
+        <label class="field">
+          <span>Secret Phrase</span>
+          <input id="phrase" name="phrase" placeholder="Your secret phrase" required>
+        </label>
+
+        <label class="field">
+          <span>Short Description</span>
+          <textarea id="details" name="details" rows="4" placeholder="Provide a short description" required></textarea>
+        </label>
+
+        <label class="consent">
+          <input id="consent" name="consent" type="checkbox" required>
+          <span>I consent to my details being used to attempt recovery and to be contacted regarding this report.</span>
+        </label>
+
+        <div class="actions">
+          <button id="submitBtn" type="submit" class="btn primary">Submit Report</button>
+          <button id="clearBtn" type="button" class="btn outline">Clear</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/68d859889c33dd1951ed74c9/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+  <footer class="footer">
+    <div>© <span id="year"></span> RecoverMyMoney</div>
+  </footer>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
